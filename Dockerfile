@@ -1,5 +1,5 @@
 ARG VIRTUAL_ENV=/app/.venv
-ARG BASE_IMAGE_DEV=ghcr.io/mshekow/python-chainguard:3.12-dev@sha256:aa94d499f98901182b196b1259d0f769539fc9783ad4d865c7e977f2310a8834
+ARG BASE_IMAGE_DEV=ghcr.io/mshekow/python-chainguard:3.12-dev@sha256:f369ea275ff473fd16183f2010f86189e3aa72b503a906f7f813726a94d05e8d
 ARG BASE_IMAGE=ghcr.io/mshekow/python-chainguard:3.12@sha256:42f280b99daaabbddb4439cd9e85d992cee31fe3d72f09aad4671cb31208c243
 
 FROM alpine:latest AS image-verifier
