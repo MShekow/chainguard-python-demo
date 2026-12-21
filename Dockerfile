@@ -1,6 +1,6 @@
 ARG VIRTUAL_ENV=/app/.venv
 ARG BASE_IMAGE_DEV=ghcr.io/mshekow/python-chainguard:3.12-dev@sha256:55a7edbe8002aa0573bdb2cf056397d0ad8c5323977c7aa053d05890e1e07df4
-ARG BASE_IMAGE=ghcr.io/mshekow/python-chainguard:3.12@sha256:f5970a3709380617b1a16a90d719c2d49cdb6a284dd4a1a8e5cb0dd7e531b7d2
+ARG BASE_IMAGE=ghcr.io/mshekow/python-chainguard:3.12@sha256:ba7757607fceb3319d12f74c67d55a60d35ef2654acead9ebf19db313682c2ab
 
 FROM alpine:latest AS image-verifier
 RUN apk add -u cosign
